@@ -7,10 +7,10 @@ React components for rendering messages from [`@worldware/msg`](https://www.npmj
 `@worldware/msg` is a **peer dependency** of `@worldware/msg-react` (and is marked external in the build). Install both packages in your app:
 
 ```bash
-npm install @worldware/msg@^0.13.0 @worldware/msg-react
+npm install @worldware/msg @worldware/msg-react
 ```
 
-That keeps a single shared `@worldware/msg` instance and types in the dependency tree and avoids duplicate copies. On 0.x, caret ranges do not include the next minor, so install a `@worldware/msg` release that satisfies this package's peer (`^0.13.0`). Typed message keys (see [`createMsgComponents`](#createmsgcomponents)) need 0.13 or later.
+That keeps a single shared `@worldware/msg` instance and types in the dependency tree and avoids duplicate copies. This package accepts any `@worldware/msg` release from 0.13 up to (but not including) 1.0 (`>=0.13.0 <1.0.0`). Typed message keys (see [`createMsgComponents`](#createmsgcomponents)) need 0.13 or later.
 
 ## Components
 
